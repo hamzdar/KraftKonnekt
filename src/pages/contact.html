@@ -1,0 +1,31 @@
+<section class="hero hero-contact"><h1>Kontakt</h1></section>
+<section class="contact-content">
+  <div>
+    <div class="contact-details">
+      <h2>Kontakt aufnehmen</h2>
+      <p>Telefon: <a href="tel:+4917656997148">+4917656997148</a></p>
+      <p>E-Mail: <a href="mailto:{{email}}">info@kraftkonnekt.de</a></p>
+      <p>Adresse:</p>
+      <div class="social-links"><a href="https://www.facebook.com/">Facebook</a><a href="https://www.instagram.com/">Instagram</a><a href="https://x.com/">Twitter</a><a href="https://www.youtube.com/">Youtube</a></div>
+    </div>
+    <div class="map-placeholder">
+      <span aria-hidden="true">ⓘ</span>
+      <h3>Wir benötigen Ihre Zustimmung zum Laden dieser Karte</h3>
+      <p>Für die Einbettung von Karteninhalten verwenden wir einen Drittanbieterdienst der Daten über Ihre Aktivitäten sammelt. Bitte überprüfen Sie die Details in der Datenschutzerklärung und akzeptieren Sie den Dienst, um die Karte anzuzeigen.</p>
+      <button class="button" id="map-consent">Akzeptieren</button>
+      <p id="map-status" role="status" hidden>Die ursprüngliche Karte zeigt Berlin Alexanderplatz. <a href="https://www.google.com/maps?q=52.5219814,13.413306" target="_blank" rel="noopener noreferrer">Karte in Google Maps öffnen</a></p>
+    </div>
+  </div>
+  <form class="contact-form" data-email="{{email}}">
+    <label for="name">Name *</label>
+    <input id="name" name="name" type="text" required maxlength="200" autocomplete="name">
+    <label for="message">Nachricht</label>
+    <textarea id="message" name="message" rows="10" maxlength="2500"></textarea>
+    <label class="consent"><input type="checkbox" name="consent" required><span>Ich bin damit einverstanden, dass diese Daten zum Zwecke der Kontaktaufnahme gespeichert und verarbeitet werden. Mir ist bekannt, dass ich meine Einwilligung jederzeit widerrufen kann. *</span></label>
+    <p>*Bitte füllen Sie alle erforderlichen Felder aus.</p>
+    <button class="button" type="submit">Send</button>
+    <p class="form-note">Öffnet eine vorbereitete Nachricht in Ihrem E-Mail-Programm.</p>
+    <p class="form-note" id="form-status" role="status" hidden></p>
+    <noscript><p>Bitte senden Sie Ihre Anfrage direkt an <a href="mailto:{{email}}">{{email}}</a>.</p></noscript>
+  </form>
+</section>
